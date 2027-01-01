@@ -45,9 +45,7 @@ class Solution:
             return i
 
 
-nums = [7, 0, 0, 1, 7, 7, 2, 7, 7]
 
-print(majorityElement(nums))
 
 
 
