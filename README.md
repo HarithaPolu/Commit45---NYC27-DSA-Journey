@@ -10,5 +10,3 @@ Python
 
 ## Progress
 - [ ] Day 01
-- [ ] Day 02
-- [ ] Day 03
