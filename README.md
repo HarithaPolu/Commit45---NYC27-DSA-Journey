@@ -8,5 +8,13 @@ To improve my problem-solving skills through consistent coding practice using Py
 ## Language
 Python
 
-## Progress
-- [ ] Day 01
+## Progress Tracker
+
+| Day | Problems Solved | Status |
+|---|---:|---|
+| Day 01 | 4/4 | Completed |
+| Day 02 | 0/4 | Not Started |
+
+**Total Problems Solved:** 4
+
+**Language:** Python
