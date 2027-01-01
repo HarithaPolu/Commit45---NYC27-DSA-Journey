@@ -17,4 +17,3 @@ Python
 
 **Total Problems Solved:** 4
 
-**Language:** Python
