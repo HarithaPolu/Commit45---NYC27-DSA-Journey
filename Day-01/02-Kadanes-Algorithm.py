@@ -21,14 +21,8 @@ class Solution:
 # 3. If the current sum becomes negative, reset it to 0.
 # 4. Add the current element to the running sum.
 # 5. Update global_max whenever a larger sum is found.
-# 
-# Complexity Comparison:
-# Approach 1: Time O(n), Space O(1)
-# Approach 2: Time O(n), Space O(1)
-#
-# Key Learning:
-# A negative running sum can be discarded because it reduces
-# the sum of any subarray that extends it.      
+
+     
 class Solution:
     def maxSubArray(nums):
     current_max = 0
@@ -44,4 +38,10 @@ class Solution:
 
     return global_max
 
-
+# Complexity Comparison:
+# Approach 1: Time O(n), Space O(1)
+# Approach 2: Time O(n), Space O(1)
+#
+# Key Learning:
+# A negative running sum can be discarded because it reduces
+# the sum of any subarray that extends it. 
