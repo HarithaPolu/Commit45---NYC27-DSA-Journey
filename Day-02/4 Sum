@@ -1,1 +1,59 @@
+"""
+Problem: 4Sum
 
+Initial Approach: Brute Force
+- Use four nested loops to generate combinations of four elements.
+- Check whether their sum equals the given target.
+- Avoid adding duplicate quadruplets.
+- Time Complexity: O(n^4) (excluding duplicate-checking overhead)
+- Space Complexity: Depends on the output and temporary storage.
+
+Optimized Approach: Sorting + Two Fixed Pointers + Two Pointers
+- Sort the input array.
+- Fix the first element using pointer i.
+- Fix the second element using pointer j.
+- Use left and right pointers to find the remaining two elements.
+- Calculate the sum of all four elements.
+- If the sum equals the target, store the quadruplet.
+- If the sum is smaller than the target, move left forward.
+- If the sum is greater than the target, move right backward.
+- Skip duplicate values for i, j, left and right.
+- Time Complexity: O(n^3)
+- Auxiliary Space Complexity: O(n) for Python sorting.
+
+Key Learning:
+4Sum extends the two-pointer approach used in 3Sum.
+By fixing two elements and searching for the remaining
+two using pointers, we reduce the time complexity
+from O(n^4) to O(n^3).
+"""
+class Solution:
+    def fourSum(self, nums, target):
+        res=[]
+        nums=sorted(nums)
+        for i in range(len(nums)-3):
+            if i>0 and nums[i]==nums[i-1]:
+                    continue
+            for j in range(i+1,len(nums)-2):
+                if j>i+1 and nums[j]==nums[j-1]:
+                    continue
+
+                
+                left=j+1
+                right=len(nums)-1
+                while left<right:
+                    if nums[i]+nums[j]+nums[left]+nums[right]==target:
+                        res.append([nums[i],nums[j],nums[left],nums[right]])
+                        left+=1
+                        right-=1
+                        while left<right and nums[left]==nums[left-1]:
+                            left+=1
+                        while left<right and nums[right]==nums[right+1]:
+                            right-=1
+                    elif nums[i]+nums[j]+nums[left]+nums[right]>target:
+                        right-=1
+                    else:
+                        left+=1
+        return res
+
+        
