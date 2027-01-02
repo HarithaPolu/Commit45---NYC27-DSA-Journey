@@ -13,7 +13,7 @@ Python
 | Day | Problems Solved | Status |
 |---|---:|---|
 | Day 01 | 4/4 | Completed |
-| Day 02 | 0/4 | Not Started |
+| Day 02 | 4/4 | Completed |
 
-**Total Problems Solved:** 4
+**Total Problems Solved:** 8
 
