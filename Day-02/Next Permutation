@@ -32,7 +32,7 @@ The entire operation can be performed in-place.
 """
 class Solution:
     def nextPermutation(self, nums):
-  
+
         for i in range(len(nums)-2,-1,-1):
             if nums[i]<nums[i+1]:
                 break
@@ -52,3 +52,8 @@ class Solution:
             left+=1
             right-=1
         return nums
+                
+                
+ 
+ 
+ 
